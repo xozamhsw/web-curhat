@@ -1,0 +1,18 @@
+export const BAD_WORDS = [
+  "anjing",
+  "bangsat",
+  "kontol",
+  "memek",
+  "goblok",
+  "tolol",
+  "bajingan",
+  "brengsek",
+  "jancuk",
+  "perek",
+  "banci",
+  "brengsek",
+  "tai",
+  "babi",
+  "sundal",
+  "pelacur",
+]
